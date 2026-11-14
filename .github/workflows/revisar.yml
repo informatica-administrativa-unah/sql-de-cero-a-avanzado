@@ -1,0 +1,29 @@
+# Corre el revisor en cada push y en cada pull request.
+# En tu copia (hecha con "Use this template" o con fork) revisa tus ejercicios.
+# En el repo original revisa que las soluciones corran, porque ahí los ejercicios están vacíos.
+name: Revisar ejercicios
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Revisar las soluciones (repo original)
+        if: github.repository == 'informatica-administrativa-unah/sql-de-cero-a-avanzado'
+        run: python herramientas/revisar.py --soluciones
+
+      - name: Revisar tus ejercicios
+        if: github.repository != 'informatica-administrativa-unah/sql-de-cero-a-avanzado'
+        run: python herramientas/revisar.py
