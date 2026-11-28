@@ -1,7 +1,7 @@
 """Corre un archivo .sql contra empresa.db y muestra cada resultado como tabla.
 
 Uso:
-    python datos/correr.py 02_SELECT_y_WHERE/ejemplos/01_select_basico.sql
+    python datos/correr.py 02_SELECT_y_WHERE/ejemplo_01_select_basico.sql
     python datos/correr.py mi_consulta.sql --bd otra/ruta.db
 
 Sirve si no tenés DB Browser for SQLite a mano. Separa las sentencias por punto y coma,

@@ -38,9 +38,9 @@ Cada carpeta tiene lo mismo:
 ```
 05_JOINs/
 ├── teoria.md          lo que tenés que leer primero
-├── ejemplos/          consultas comentadas para correr y modificar
-├── ejercicios/        enunciados con espacio para tu respuesta
-└── soluciones/        una forma de resolverlos (hay otras)
+├── ejemplo_*          consultas comentadas para correr y modificar
+├── ejercicios.sql     enunciados con espacio para tu respuesta
+└── soluciones.sql     una forma de resolverlos (hay otras)
 ```
 
 ## Cómo empezar
@@ -56,7 +56,7 @@ Cada carpeta tiene lo mismo:
 
 3. Corré las consultas de una de estas dos formas:
    1. Con [DB Browser for SQLite](https://sqlitebrowser.org/dl/): abrí `empresa.db`, andá a la pestaña "Ejecutar SQL", pegá la consulta y ejecutala.
-   2. Desde la terminal: `python datos/correr.py 02_SELECT_y_WHERE/ejemplos/02_where.sql`
+   2. Desde la terminal: `python datos/correr.py 02_SELECT_y_WHERE/ejemplo_02_where.sql`
 
 Si no tenés Python, también podés crear la base en DB Browser: "Nueva base de datos", después "Ejecutar SQL" y pegá primero `datos/esquema.sql` y luego `datos/datos.sql`.
 
@@ -71,7 +71,7 @@ Si no tenés Python, también podés crear la base en DB Browser: "Nueva base de
 
 El repo trae un revisor que compara tus respuestas con las soluciones. No te dice la respuesta: te dice qué ejercicio está bien, cuál falta y qué no cuadra.
 
-1. Escribí tu respuesta debajo de `-- Tu respuesta:` en cada `ejercicios/ejercicios_NN.sql`. Arriba de cada una dice cuántas filas y qué columnas devuelve la solución, para que sepás a qué apuntarle.
+1. Escribí tu respuesta debajo de `-- Tu respuesta:` en cada `ejercicios.sql`. Arriba de cada una dice cuántas filas y qué columnas devuelve la solución, para que sepás a qué apuntarle.
 2. Corré el revisor desde la carpeta del curso:
 
    ```

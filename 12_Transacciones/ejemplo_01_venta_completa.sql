@@ -1,6 +1,6 @@
 -- Tema 12, ejemplo 1: registrar una venta completa dentro de una transacción.
 -- Este archivo cambia la base. Para volver a empezar: python datos/crear_bd.py
--- Correlo con: python datos/correr.py 12_Transacciones/ejemplos/01_venta_completa.sql
+-- Correlo con: python datos/correr.py 12_Transacciones/ejemplo_01_venta_completa.sql
 
 PRAGMA foreign_keys = ON;
 
