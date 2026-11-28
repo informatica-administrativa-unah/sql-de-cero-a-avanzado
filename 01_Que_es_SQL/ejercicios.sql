@@ -1,5 +1,5 @@
 -- Tema 01. Ejercicios
--- Escribí tu respuesta debajo de cada enunciado. Las soluciones están en ../soluciones/
+-- Escribí tu respuesta debajo de cada enunciado. Las soluciones están en soluciones.sql
 -- pero intentalo primero, aunque te salga mal.
 
 -- Ejercicio 1

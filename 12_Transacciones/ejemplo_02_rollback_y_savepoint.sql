@@ -1,5 +1,5 @@
 -- Tema 12, ejemplo 2: ROLLBACK y SAVEPOINT.
--- Correlo con: python datos/correr.py 12_Transacciones/ejemplos/02_rollback_y_savepoint.sql
+-- Correlo con: python datos/correr.py 12_Transacciones/ejemplo_02_rollback_y_savepoint.sql
 
 PRAGMA foreign_keys = ON;
 

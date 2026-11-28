@@ -1,6 +1,6 @@
 -- Tema 12. Ejercicios
 -- Estos ejercicios cambian la base. Antes de empezar corré: python datos/crear_bd.py
--- Correlos con: python datos/correr.py 12_Transacciones/ejercicios/ejercicios_12.sql
+-- Correlos con: python datos/correr.py 12_Transacciones/ejercicios.sql
 
 PRAGMA foreign_keys = ON;
 

@@ -75,7 +75,7 @@ python datos/crear_bd.py
 Después tenés dos caminos:
 
 1. Abrí `empresa.db` en DB Browser for SQLite, pestaña "Ejecutar SQL", pegá la consulta y dale al botón de ejecutar.
-2. Desde la terminal: `python datos/correr.py 01_Que_es_SQL/ejemplos/01_explorar_la_base.sql`
+2. Desde la terminal: `python datos/correr.py 01_Que_es_SQL/ejemplo_01_explorar_la_base.sql`
 
 ## Reglas de escritura que conviene agarrar desde ya
 

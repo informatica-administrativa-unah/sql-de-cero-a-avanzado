@@ -7,7 +7,7 @@ Uso, desde la carpeta del curso:
 
 Cómo funciona:
     1. Crea la base de práctica en memoria con datos/esquema.sql y datos/datos.sql. No toca tu empresa.db.
-    2. Lee ejercicios/ejercicios_NN.sql y soluciones/soluciones_NN.sql y los parte por "-- Ejercicio N".
+    2. Lee ejercicios.sql y soluciones.sql de cada tema y los parte por "-- Ejercicio N".
     3. Corre tu respuesta y la solución, ejercicio por ejercicio y en orden, cada una en su propia base.
     4. Compara el último resultado (la última consulta que devuelve filas) y cómo quedó la base.
 
@@ -219,10 +219,8 @@ def carpeta_de(tema):
 
 
 def revisar_tema(carpeta, usar_soluciones=False):
-    num = carpeta.name[:2]
-    sol_texto = (carpeta / "soluciones" / f"soluciones_{num}.sql").read_text(encoding="utf-8")
-    archivo_estudiante = carpeta / ("soluciones" if usar_soluciones else "ejercicios") / \
-        (f"soluciones_{num}.sql" if usar_soluciones else f"ejercicios_{num}.sql")
+    sol_texto = (carpeta / "soluciones.sql").read_text(encoding="utf-8")
+    archivo_estudiante = carpeta / ("soluciones.sql" if usar_soluciones else "ejercicios.sql")
     est_texto = archivo_estudiante.read_text(encoding="utf-8")
     pre_sol, sol = partir(sol_texto)
     pre_est, est = partir(est_texto)
@@ -240,7 +238,7 @@ def revisar_tema(carpeta, usar_soluciones=False):
         modo = MODO.search(bloque_sol)
         modo = modo.group(1).lower() if modo else ""
         if not sin_comentarios(bloque_sol).strip() or modo == "escrita":
-            resultados.append((n, "escrita", f"se responde en un comentario: compará con soluciones/soluciones_{num}.sql"))
+            resultados.append((n, "escrita", f"se responde en un comentario: compará con {carpeta.name}/soluciones.sql"))
             continue
         res_sol = correr(base_sol, bloque_sol)
         est_sol = estado(base_sol)
