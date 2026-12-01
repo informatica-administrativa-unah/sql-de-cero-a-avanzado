@@ -2,6 +2,8 @@
 
 `SELECT` elige columnas. `WHERE` elige filas. Con esas dos ya podés contestar la mitad de las preguntas que te va a hacer un jefe.
 
+Antes de empezar, hacé las tres preguntas de [Antes](quiz.md#antes-de-empezar) del quiz del tema; al terminar, las cinco de [Después](quiz.md#al-terminar).
+
 ## Elegir columnas
 
 ```sql
