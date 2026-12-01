@@ -2,6 +2,8 @@
 
 En el tema 01 seguimos una relación a mano: buscamos el `cliente_id` de una venta y después fuimos a la tabla de clientes. `JOIN` hace eso en una sola consulta. Es el tema donde más gente se traba, así que andá despacio y corré cada ejemplo.
 
+Antes de empezar, hacé las tres preguntas de [Antes](quiz.md#antes-de-empezar) del quiz del tema; al terminar, las cinco de [Después](quiz.md#al-terminar).
+
 ## INNER JOIN
 
 Junta las filas de dos tablas cuando se cumple una condición, casi siempre "la llave foránea de una es igual a la llave primaria de la otra":
