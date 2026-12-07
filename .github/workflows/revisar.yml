@@ -27,3 +27,6 @@ jobs:
       - name: Revisar tus ejercicios
         if: github.repository != 'informatica-administrativa-unah/sql-de-cero-a-avanzado'
         run: python herramientas/revisar.py
+
+      - name: Revisar formato de los quizzes
+        run: python herramientas/revisar_quiz.py

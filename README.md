@@ -79,6 +79,8 @@ El repo trae un revisor que compara tus respuestas con las soluciones. No te dic
    python herramientas/revisar.py 05     solo el tema 05
    ```
 
+   Para verificar el formato de los quizzes del curso, corré `python herramientas/revisar_quiz.py` (o `python herramientas/revisar_quiz.py 05` para un solo tema).
+
 3. Cada ejercicio sale con una de estas marcas:
 
    | Marca | Qué significa |
