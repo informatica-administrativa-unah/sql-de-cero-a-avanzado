@@ -142,6 +142,7 @@ Para dudas o ideas sin código, abrí un issue.
 Gracias a quienes aportan a este repo. Cuando tu PR se fusiona, quien lo revisa te agrega aquí con lo que hiciste.
 
 - [@Dio77799](https://github.com/Dio77799): autor y mantenimiento
+- [@victorvlr](https://github.com/victorvlr): `revisar_quiz.py`, que revisa el formato de los quizzes (#12)
 
 ## Licencia
 
